@@ -1,0 +1,50 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.52" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1F2937"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 260) rotate(30) scale(620 420)">
+      <stop stop-color="#06B6D4" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1620 840) rotate(-12) scale(760 480)">
+      <stop stop-color="#22D3EE" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" x="0" y="0" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <ellipse cx="320" cy="260" rx="620" ry="420" fill="url(#glowA)"/>
+  <ellipse cx="1620" cy="840" rx="760" ry="480" fill="url(#glowB)"/>
+
+  <g opacity="0.42">
+    <path d="M-120 860C140 790 300 960 520 860C700 780 860 610 1050 640C1200 664 1290 780 1450 820C1670 878 1820 760 2040 820" stroke="#E2E8F0" stroke-opacity="0.65" stroke-width="28" stroke-linecap="round"/>
+    <path d="M-80 320C140 280 280 120 500 190C690 248 820 470 1030 460C1220 450 1320 280 1510 250C1730 215 1840 350 2020 360" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="24" stroke-linecap="round"/>
+    <path d="M40 1110C270 1000 380 840 600 860C830 882 920 1080 1140 1020C1330 968 1430 790 1640 760C1820 734 1920 850 2050 890" stroke="#F1F5F9" stroke-opacity="0.5" stroke-width="20" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <circle cx="520" cy="860" r="14" fill="#FFFFFF"/>
+    <circle cx="520" cy="860" r="28" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="6"/>
+
+    <circle cx="1510" cy="250" r="14" fill="#FFFFFF"/>
+    <circle cx="1510" cy="250" r="28" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="6"/>
+
+    <circle cx="1030" cy="460" r="12" fill="#CFFAFE"/>
+    <circle cx="1030" cy="460" r="24" stroke="#67E8F9" stroke-opacity="0.4" stroke-width="5"/>
+  </g>
+
+  <g filter="url(#blur)" opacity="0.35">
+    <rect x="360" y="810" width="260" height="100" rx="24" fill="#22D3EE"/>
+    <rect x="1380" y="200" width="240" height="88" rx="22" fill="#06B6D4"/>
+  </g>
+</svg>
